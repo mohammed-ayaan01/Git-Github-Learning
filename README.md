@@ -50,7 +50,8 @@ git-learnings/
     ├── Conventional Commits
     └── Git Fetch and Git Pull
 ├── 08-Multi-User-Workflow.md
-└── 09-CheatSheet.html
+├── 09-CheatSheet.html
+└── 10-Advanced-Git.md
 ```
 
 ## 🧠 Key concepts I want to remember
