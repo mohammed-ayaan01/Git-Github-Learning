@@ -85,3 +85,17 @@ git add <file name>
 git commit -m "Resolved merge conflict"
 ```
 ---
+
+## ✅ Best Practices
+
+> **One Feature → One Branch** — keep each branch focused on a single feature or fix.
+
+> **Never develop directly on main** — always branch off before making changes.
+
+> **Delete merged branches after completion** — keeps your branch list clean and avoids confusion later.
+
+> **Use meaningful branch names** — e.g. `feature/login-page` instead of `branch1`.
+
+> **Keep branches short-lived** — merge and delete quickly to avoid painful, large merge conflicts down the line.
+
+---
