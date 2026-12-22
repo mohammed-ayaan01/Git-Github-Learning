@@ -4,20 +4,64 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Git_CheatSheet</title>
-    <link rel = "icon" href = "">
+    <link rel="icon" href="">
 </head>
-<body style="display: flex;">  
-    <div style="width: 50%; border-radius: 15px; padding: 15px; box-shadow: 0 0 15px red;">
-        <h3 align = "center">Introduction</h3>
-        <ol type="1">
-            <li>git --version</li>
-            <li>git config --global user.name "Your Name"</li>
-            <li>git config --global user.email "your_email"</li>
-            <li>git config --global --list</li>
-        </ol>
-    </div>  
-    <div style="flex: 1; border-radius: 15px; padding: 15px; border: 2px solid red; box-shadow: 0 0 15px greenyellow;">
-        <h3 align = "center" >Three Stage Architecture</h3>
+<body style="display: flex; gap: 10px; flex-wrap: wrap;">
+
+    <!-- Row 1 Left Top and Bottom Card -->
+    <div style="flex: 1; display: flex; flex-direction: column; gap: 10px;">
+        <div style="border-radius: 15px; border: 2px solid; padding: 15px; box-shadow: 0 0 15px #9462e1;">
+            <h3 align="center">Introduction</h3>
+            <ol type="1">
+                <li>git --version</li>
+                <li>git config --global user.name "Your Name"</li>
+                <li>git config --global user.email "your_email"</li>
+                <li>git config --global --list</li>
+            </ol>
+        </div> 
+
+        <div style="flex: 1; border-radius: 15px; padding: 15px; border: 2px solid; box-shadow: 0 0 15px #9462e1;">
+            <h3 align="center">Branch</h3>
+            <ol type="1">
+                <li>git branch branch_name</li>
+                <li>git switch branch_name</li>
+                <li>git switch -c branch_name</li>
+                <li>git merge branch_name</li>
+            </ol>
+        </div>
     </div>
+
+    <!-- Row 1 Right 100% Card --> 
+    <div style="flex: 1; border-radius: 15px; padding: 15px; border: 2px solid; box-shadow: 0 0 15px #9462e1;">
+        <h3 align="center">Commands</h3>
+        <ol type="1">
+            <li>git status</li>
+            <li>git init</li>
+            <li>git add .</li>
+            <li>git commit -m "Commit_Message"</li>
+            <li>git clone &lt;Link&gt; &lt;name&gt;</li>
+            <li>touch .gitignore</li>
+            <li>touch .gitkeep</li>
+            <li>git diff</li>
+            <li>git diff --staged</li>
+            <li>git commit -a -m "Direct_Commit"</li>
+            <li>git rm --cached File_name</li>
+            <li>git mv old_File_name Current_File_name</li>
+            <li>git log -p</li>
+            <li>git log --pretty=oneline</li>
+            <li>git restore --staged file_name</li>
+            <li>git checkout -- file_name</li>
+            <li>git push -u origin main</li>
+            <li>git config --global alias.shortcut_name 'git_command'</li>
+            <li>git tag -a v1.0 -m "My Release 1"</li>
+        </ol>
+    </div>
+
+    <!-- Forces Row 2 onto a new line -->
+    <div style="flex-basis: 100%; height: 0;"></div>
+
+    <!-- Row 2-->
+
+    
 </body>
 </html>

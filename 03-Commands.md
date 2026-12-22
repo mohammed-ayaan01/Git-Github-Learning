@@ -270,6 +270,11 @@ git remote
 > Lists all the remote repositories associated with the current Git repository.
 
 ```bash
+git remote -v
+```
+> Lists the alias names plus the exact fetch and push URLs.
+
+```bash
 git push -u origin master
 ```
 > Pushes the committed changes to the `master` branch of the remote repository and sets it as the default upstream branch.
