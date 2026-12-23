@@ -1,81 +1,163 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Git_CheatSheet</title>
-    <link rel="icon" href="">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Git &amp; GitHub Cheat Sheet</title>
+<link rel="stylesheet" href="style.css">
 </head>
-<body style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px; background-color: black;">
+<body>
+<svg class="sprite" aria-hidden="true">
+  <symbol id="branch" viewBox="0 0 24 24"><path d="M6 8v8M18 10c0 5-6 4-12 6"/><circle cx="6" cy="5" r="3"/><circle cx="6" cy="19" r="3"/><circle cx="18" cy="7" r="3"/></symbol>
+  <symbol id="term" viewBox="0 0 24 24"><path d="m4 6 6 6-6 6M13 18h7"/></symbol>
+  <symbol id="cloud" viewBox="0 0 24 24"><path d="M7 19h10a4 4 0 0 0 1-8 6 6 0 0 0-12-1 4.5 4.5 0 0 0 1 9z"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M2 12h6M16 12h6"/></symbol>
+  <symbol id="undo" viewBox="0 0 24 24"><path d="M8 5 3 10l5 5M3 10h11a6 6 0 0 1 0 12h-3"/></symbol>
+  <symbol id="box" viewBox="0 0 24 24"><path d="M3 8h18v12H3zM5 4h14l2 4H3zM9 12h6"/></symbol>
+  <symbol id="tag" viewBox="0 0 24 24"><path d="M3 3h8l10 10-8 8L3 11zM7.5 7.5h.01"/></symbol>
+</svg>
 
-    <!-- Row 1 Left Top and Bottom Card -->
-    <div style="display: flex; flex-direction: column; gap: 10px;">
-        <div style="border-radius: 15px; border: 2px solid; padding: 15px; box-shadow: 0 0 15px #9462e1; color: white;">
-            <h3 align="center">Introduction</h3>
-            <ol type="1">
-                <li>git --version</li>
-                <li>git config --global user.name "Your Name"</li>
-                <li>git config --global user.email "your_email"</li>
-                <li>git config --global --list</li>
-            </ol>
-        </div>
+<header class="hero">
+  <svg class="hero-graph" viewBox="0 0 120 90" aria-hidden="true">
+    <path d="M10 65h100M30 65c15 0 10-40 30-40h15c20 0 15 40 25 40"/>
+    <circle cx="10" cy="65" r="6"/><circle cx="30" cy="65" r="6"/><circle cx="60" cy="25" r="6"/><circle cx="75" cy="25" r="6"/><circle cx="100" cy="65" r="6"/>
+  </svg>
+  <div>
+    <h1>GIT &amp; GITHUB CHEAT SHEET</h1>
+    <p>Essential commands for modern developers.</p>
+  </div>
+</header>
 
-        <div style="flex: 1; border-radius: 15px; padding: 15px; border: 2px solid; box-shadow: 0 0 15px #9462e1; color: white;">
-            <h3 align="center">Branch</h3>
-            <ol type="1">
-                <li>git branch branch_name</li>
-                <li>git switch branch_name</li>
-                <li>git switch -c branch_name</li>
-                <li>git merge branch_name</li>
-            </ol>
-        </div>
-    </div>
+<main class="grid">
 
-    <!-- Row 1 Right 100% Card -->
-    <div style="border-radius: 15px; padding: 15px; border: 2px solid; box-shadow: 0 0 15px #9462e1; color: white;">
-        <h3 align="center">Commands</h3>
-        <ol type="1">
-            <li>git status</li>
-            <li>git init</li>
-            <li>git add .</li>
-            <li>git commit -m "Commit_Message"</li>
-            <li>git clone Repo_Link </li>
-            <li>touch .gitignore</li>
-            <li>touch .gitkeep</li>
-            <li>git diff</li>
-            <li>git diff --staged</li>
-            <li>git commit -a -m "Direct_Commit"</li>
-            <li>git rm --cached File_name</li>
-            <li>git mv old_File_name Current_File_name</li>
-            <li>git log -p</li>
-            <li>git log --pretty=oneline</li>
-            <li>git restore --staged file_name</li>
-            <li>git checkout -- file_name</li>
-            <li>git push -u origin main</li>
-            <li>git config --global alias.shortcut_name 'git_command'</li>
-            <li>git tag -a v1.0 -m "My Release 1"</li>
-        </ol>
-    </div>
+<details class="card" open>
+<summary><svg class="icon"><use href="#term"/></svg><h2>Introduction &amp; configuration</h2></summary>
+<dl>
+  <dt><code>git --version</code></dt><dd>Show the installed Git version.</dd>
+  <dt><code>git config --global user.name "Your Name"</code></dt><dd>Set your commit author name.</dd>
+  <dt><code>git config --global user.email "you@example.com"</code></dt><dd>Set your commit author email.</dd>
+  <dt><code>git config --global --list</code></dt><dd>List your global settings.</dd>
+  <dt><code>git config --global alias.shortcut_name 'git_command'</code></dt><dd>Create a shortcut for a Git command.</dd>
+</dl>
+</details>
 
-    <!-- Row 2 Left Card -->
-    <div style="border-radius: 15px; padding: 15px; border: 2px solid; box-shadow: 0 0 15px #9462e1; color: white;">
-        <h3 align = "center">Stash</h3>
-        <ol type = "1">
-            <li>git stash</li>
-            <li>git stash list</li>
-            <li>git stash pop</li>
-        </ol>
-    </div>
+<details class="card" open>
+<summary><svg class="icon"><use href="#term"/></svg><h2>Basic commands</h2></summary>
+<dl>
+  <dt><code>git status</code></dt><dd>Show staged, unstaged and untracked files.</dd>
+  <dt><code>git init</code></dt><dd>Create a repository in this folder.</dd>
+  <dt><code>git clone repository_url</code></dt><dd>Copy a repository to your machine.</dd>
+  <dt><code>git diff</code></dt><dd>Show unstaged changes.</dd>
+  <dt><code>git diff --staged</code></dt><dd>Show staged changes.</dd>
+  <dt><code>git log</code></dt><dd>Show commit history.</dd>
+  <dt><code>git log --oneline</code></dt><dd>Show one line per commit, with short IDs.</dd>
+  <dt><code>git log --pretty=oneline</code></dt><dd>Show one line per commit, with full IDs.</dd>
+  <dt><code>git log -p</code></dt><dd>Show history with the changes in each commit.</dd>
+  <dt><code>git show</code></dt><dd>Show the latest commit and its changes.</dd>
+  <dt><code>touch .gitignore</code></dt><dd>Create the file that lists what Git should ignore (use Git Bash on Windows).</dd>
+  <dt><code>touch .gitkeep</code></dt><dd>Create a placeholder so an otherwise empty folder can be committed. The name is a convention.</dd>
+</dl>
+</details>
 
-    <!-- Row 2 Right Card -->
-    <div style="border-radius: 15px; padding: 15px; border: 2px solid; box-shadow: 0 0 15px #9462e1; color: white;">
-        <h3 align = "center">Rebase</h3>
-        <ol type = "1">
-            <li>git rebase branch_name</li>
-        </ol>
-    </div>
+<details class="card" open>
+<summary><svg class="icon"><use href="#branch"/></svg><h2>Branch management</h2></summary>
+<dl>
+  <dt><code>git branch</code></dt><dd>List local branches.</dd>
+  <dt><code>git branch branch_name</code></dt><dd>Create a branch without switching.</dd>
+  <dt><code>git switch branch_name</code></dt><dd>Switch to a branch.</dd>
+  <dt><code>git switch -c branch_name</code></dt><dd>Create a branch and switch to it.</dd>
+  <dt><code>git switch -</code></dt><dd>Return to the previous branch.</dd>
+  <dt><code>git branch -d branch_name</code></dt><dd>Delete a merged branch.</dd>
+</dl>
+</details>
 
-    
+<details class="card" open>
+<summary><svg class="icon"><use href="#cloud"/></svg><h2>Remote repository</h2></summary>
+<dl>
+  <dt><code>git remote -v</code></dt><dd>List remotes and their URLs.</dd>
+  <dt><code>git remote add origin repository_url</code></dt><dd>Connect a remote named origin.</dd>
+  <dt><code>git fetch origin</code></dt><dd>Download updates without merging.</dd>
+  <dt><code>git pull origin main</code></dt><dd>Fetch main and integrate it into the current branch.</dd>
+  <dt><code>git push origin main</code></dt><dd>Upload your local main branch.</dd>
+  <dt><code>git push -u origin main</code></dt><dd>Push and set the upstream branch.</dd>
+</dl>
+</details>
 
+<details class="card" open>
+<summary><svg class="icon"><use href="#check"/></svg><h2>Staging &amp; commits</h2></summary>
+<dl>
+  <dt><code>git add .</code></dt><dd>Stage changes in this folder and below.</dd>
+  <dt><code>git add filename</code></dt><dd>Stage one file.</dd>
+  <dt><code>git commit -m "message"</code></dt><dd>Record staged changes.</dd>
+  <dt><code>git commit --amend</code></dt><dd>Replace the latest commit.</dd>
+  <dt><code>git commit -a -m "message"</code></dt><dd>Stage tracked changes and commit. New files are skipped.</dd>
+  <dt><code>git rm --cached filename</code></dt><dd>Stop tracking a file but keep it on your computer.</dd>
+  <dt><code>git mv old_filename new_filename</code></dt><dd>Rename or move a file and stage the change.</dd>
+</dl>
+<p class="warn">Amending rewrites history. Avoid it on shared commits.</p>
+</details>
+
+<details class="card" open>
+<summary><svg class="icon"><use href="#undo"/></svg><h2>Undo &amp; recovery</h2></summary>
+<dl>
+  <dt><code>git restore filename</code></dt><dd>Discard unstaged edits. This can’t be undone.</dd>
+  <dt><code>git restore --staged filename</code></dt><dd>Unstage a file and keep its edits.</dd>
+  <dt><code>git checkout -- filename</code></dt><dd>Older way to discard unstaged edits. This can’t be undone.</dd>
+  <dt><code>git revert commit_id</code></dt><dd>Add a new commit that reverses an earlier one.</dd>
+  <dt><code>git reset HEAD~1</code></dt><dd>Undo the last commit; keep its changes unstaged.</dd>
+</dl>
+<p class="warn">Reset can rewrite history. With <code>--hard</code> it also discards uncommitted work.</p>
+</details>
+
+<details class="card" open>
+<summary><svg class="icon"><use href="#box"/></svg><h2>Stash</h2></summary>
+<dl>
+  <dt><code>git stash</code></dt><dd>Shelve tracked changes (add <code>-u</code> for untracked files).</dd>
+  <dt><code>git stash list</code></dt><dd>List saved stashes.</dd>
+  <dt><code>git stash pop</code></dt><dd>Apply the latest stash and remove it if there are no conflicts.</dd>
+  <dt><code>git stash apply</code></dt><dd>Apply the latest stash and keep it.</dd>
+  <dt><code>git stash drop</code></dt><dd>Delete the latest stash.</dd>
+  <dt><code>git stash clear</code></dt><dd>Delete every stash.</dd>
+</dl>
+<p class="warn">Dropped or cleared stashes are hard to recover.</p>
+</details>
+
+<details class="card" open>
+<summary><svg class="icon"><use href="#branch"/></svg><h2>Merge &amp; rebase</h2></summary>
+<dl>
+  <dt><code>git merge branch_name</code></dt><dd>Combine that branch into the current one.</dd>
+  <dt><code>git rebase branch_name</code></dt><dd>Replay current commits on top of that branch.</dd>
+  <dt><code>git rebase --continue</code></dt><dd>Continue after resolving and staging conflicts.</dd>
+  <dt><code>git rebase --abort</code></dt><dd>Cancel and return to the pre-rebase state.</dd>
+</dl>
+<p class="warn">Don’t rebase commits others are building on.</p>
+</details>
+
+<details class="card" open>
+<summary><svg class="icon"><use href="#tag"/></svg><h2>Tags &amp; releases</h2></summary>
+<dl>
+  <dt><code>git tag</code></dt><dd>List tags.</dd>
+  <dt><code>git tag -a v1.0 -m "Release 1"</code></dt><dd>Create an annotated tag.</dd>
+  <dt><code>git push origin --tags</code></dt><dd>Push all local tags.</dd>
+  <dt><code>git tag -d tag_name</code></dt><dd>Delete a local tag only.</dd>
+</dl>
+<p>To publish a release, choose a tag under Releases on GitHub.</p>
+</details>
+
+<details class="card wide" open>
+<summary><svg class="icon"><use href="#cloud"/></svg><h2>GitHub collaboration</h2></summary>
+<dl class="flow">
+  <div><dt>Fork</dt><dd>Use the Fork button on GitHub to make your own copy of a repository.</dd></div>
+  <div><dt>Clone</dt><dd><code>git clone repository_url</code> downloads it.</dd></div>
+  <div><dt>Pull requests</dt><dd>Push a branch, then open a pull request on GitHub for review.</dd></div>
+  <div><dt>Fetch</dt><dd><code>git fetch origin</code> downloads updates for review.</dd></div>
+  <div><dt>Pull</dt><dd><code>git pull origin main</code> fetches and integrates.</dd></div>
+  <div><dt>Push</dt><dd><code>git push -u origin branch_name</code> publishes your branch.</dd></div>
+  <div><dt>Merge conflicts</dt><dd>Edit the marked files, run <code>git add filename</code>, then <code>git commit</code>. Cancel with <code>git merge --abort</code>. During a rebase, use <code>git rebase --continue</code>.</dd></div>
+</dl>
+</details>
+
+</main>
+<footer>Built for Developers | Git Quick Reference</footer>
 </body>
 </html>
