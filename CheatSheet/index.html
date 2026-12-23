@@ -6,11 +6,11 @@
     <title>Git_CheatSheet</title>
     <link rel="icon" href="">
 </head>
-<body style="display: flex; gap: 10px; flex-wrap: wrap;">
+<body style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px; background-color: black;">
 
     <!-- Row 1 Left Top and Bottom Card -->
-    <div style="flex: 1; display: flex; flex-direction: column; gap: 10px;">
-        <div style="border-radius: 15px; border: 2px solid; padding: 15px; box-shadow: 0 0 15px #9462e1;">
+    <div style="display: flex; flex-direction: column; gap: 10px;">
+        <div style="border-radius: 15px; border: 2px solid; padding: 15px; box-shadow: 0 0 15px #9462e1; color: white;">
             <h3 align="center">Introduction</h3>
             <ol type="1">
                 <li>git --version</li>
@@ -18,9 +18,9 @@
                 <li>git config --global user.email "your_email"</li>
                 <li>git config --global --list</li>
             </ol>
-        </div> 
+        </div>
 
-        <div style="flex: 1; border-radius: 15px; padding: 15px; border: 2px solid; box-shadow: 0 0 15px #9462e1;">
+        <div style="flex: 1; border-radius: 15px; padding: 15px; border: 2px solid; box-shadow: 0 0 15px #9462e1; color: white;">
             <h3 align="center">Branch</h3>
             <ol type="1">
                 <li>git branch branch_name</li>
@@ -31,15 +31,15 @@
         </div>
     </div>
 
-    <!-- Row 1 Right 100% Card --> 
-    <div style="flex: 1; border-radius: 15px; padding: 15px; border: 2px solid; box-shadow: 0 0 15px #9462e1;">
+    <!-- Row 1 Right 100% Card -->
+    <div style="border-radius: 15px; padding: 15px; border: 2px solid; box-shadow: 0 0 15px #9462e1; color: white;">
         <h3 align="center">Commands</h3>
         <ol type="1">
             <li>git status</li>
             <li>git init</li>
             <li>git add .</li>
             <li>git commit -m "Commit_Message"</li>
-            <li>git clone &lt;Link&gt; &lt;name&gt;</li>
+            <li>git clone Repo_Link </li>
             <li>touch .gitignore</li>
             <li>touch .gitkeep</li>
             <li>git diff</li>
@@ -57,11 +57,25 @@
         </ol>
     </div>
 
-    <!-- Forces Row 2 onto a new line -->
-    <div style="flex-basis: 100%; height: 0;"></div>
+    <!-- Row 2 Left Card -->
+    <div style="border-radius: 15px; padding: 15px; border: 2px solid; box-shadow: 0 0 15px #9462e1; color: white;">
+        <h3 align = "center">Stash</h3>
+        <ol type = "1">
+            <li>git stash</li>
+            <li>git stash list</li>
+            <li>git stash pop</li>
+        </ol>
+    </div>
 
-    <!-- Row 2-->
+    <!-- Row 2 Right Card -->
+    <div style="border-radius: 15px; padding: 15px; border: 2px solid; box-shadow: 0 0 15px #9462e1; color: white;">
+        <h3 align = "center">Rebase</h3>
+        <ol type = "1">
+            <li>git rebase branch_name</li>
+        </ol>
+    </div>
 
     
+
 </body>
 </html>
